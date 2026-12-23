@@ -4,6 +4,12 @@
 #include <ArduinoJson.h>
 #include <math.h>
 
+#if __has_include("arduino_secrets.h")
+#include "arduino_secrets.h"
+#else
+#error "Copy arduino_secrets.example.h to arduino_secrets.h and fill in your WiFi details"
+#endif
+
 // --- 传感器引脚定义 (来自代码 1 & 2) ---
 #define LDR_TL A0
 #define LDR_TR A1
@@ -17,10 +23,8 @@ const int SOLAR_PANEL_PIN = A4;  // Solar panel voltage reading
 #define TILT_SERVO_PIN 6
 
 // --- WiFi 配置 (来自代码 2) ---
-const char* WIFI_SSID = "Redmi K70 Ultra";
-const char* WIFI_PASS = "REDACTED";
-// const char* WIFI_SSID = "Free_WiFi";
-// const char* WIFI_PASS = "REDACTED";
+const char* WIFI_SSID = SECRET_SSID;
+const char* WIFI_PASS = SECRET_PASS;
 
 // --- 地理位置 (来自代码 2) ---
 const float LATITUDE = 52.378753f;

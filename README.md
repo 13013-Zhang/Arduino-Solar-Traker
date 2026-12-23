@@ -102,9 +102,11 @@ This version uses an Arduino R4 WiFi board, combining time-based predictive trac
 1.  Download the code into the `Codes/Dynamic_Step_wtih_Website/` folder.
 2.  Open `dynamic_Step_wtih_Website.ino` in the Arduino IDE.
 3.  Install the required libraries using the Library Manager.
-4.  **Crucial Configuration**: Modify the constants at the top of the sketch:
-    * `WIFI_SSID`: Your WiFi network name.
-    * `WIFI_PASS`: Your WiFi password.
+4.  **Crucial Configuration**: Copy `arduino_secrets.example.h` to `arduino_secrets.h` in the same folder and fill in your WiFi details (this file is ignored by git, so it will not be uploaded):
+    * `SECRET_SSID`: Your WiFi network name.
+    * `SECRET_PASS`: Your WiFi password.
+
+    Then set your location at the top of the sketch:
     * `LATITUDE`: Your geographic latitude (e.g., `52.378753f`).
     * `LONGITUDE`: Your geographic longitude (e.g., `-1.570225f`).
 5.  Upload the code to your Arduino R4 WiFi.

@@ -4,12 +4,18 @@
 #include <ArduinoJson.h>
 #include <Servo.h>
 
+#if __has_include("arduino_secrets.h")
+#include "arduino_secrets.h"
+#else
+#error "Copy arduino_secrets.example.h to arduino_secrets.h and fill in your WiFi details"
+#endif
+
 // ----------------------------------------------------------------------------
 // 1. CONFIGURATION CONSTANTS
 // ----------------------------------------------------------------------------
 
-const char* WIFI_SSID = "Redmi K70 Ultra";
-const char* WIFI_PASS = "REDACTED";
+const char* WIFI_SSID = SECRET_SSID;
+const char* WIFI_PASS = SECRET_PASS;
 
 
 const float LATITUDE = 34.0522; 

@@ -105,9 +105,11 @@ Read this in other languages: [English](README.md), [中文](README_ZH.md).
 1.  将代码下载到 `Codes/Dynamic_Step_wtih_Website/` 文件夹中。
 2.  在 Arduino IDE 中打开 `dynamic_Step_wtih_Website.ino`。
 3.  使用库管理器安装所需的库。
-4.  **关键配置**：修改草图顶部的常量：
-    * `WIFI_SSID`：您的 WiFi 网络名称。
-    * `WIFI_PASS`：您的 WiFi 密码。
+4.  **关键配置**：在同一文件夹中将 `arduino_secrets.example.h` 复制为 `arduino_secrets.h`，并填写您的 WiFi 信息（该文件已被 git 忽略，不会上传）：
+    * `SECRET_SSID`：您的 WiFi 网络名称。
+    * `SECRET_PASS`：您的 WiFi 密码。
+
+    然后修改草图顶部的位置常量：
     * `LATITUDE`：您的地理纬度（例如 `52.378753f`）。
     * `LONGITUDE`：您的地理经度（例如 `-1.570225f`）。
 5.  将代码上传到您的 Arduino R4 WiFi。
